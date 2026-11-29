@@ -2,7 +2,7 @@
 
 A training board over four sample sessions: filter by focus, open a session to see its timed blocks, queue a few for the week. Sample content, not coaching advice.
 
-Live: https://sports.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://sports.bookchaowalit.com (Vercel Git deploy: a push to `main` starts a deploy; see `PRODUCT.md`).
 
 ## What it does not do
 

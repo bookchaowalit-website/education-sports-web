@@ -27,7 +27,8 @@ A visitor who wants to browse a few session shapes and pick one for the week.
 ## Live URL and deploy state
 
 - Live: https://sports.bookchaowalit.com (HTTP 200 on 2026-10-23).
-- The Vercel project `bookchaowalit-sports-frontend` has no Git link and is deployed only by CLI. Its last production deploy is 2026-10-08 (CLI, commit 989fae6, before the Next 16.4.2 CVE patch); the CVE patch deploy is queued with the coordinator (Vercel free-plan deploy limit hit on 2026-10-23). A push to `main` does not deploy: the L2 work stays undeployed until the owner connects Vercel Git to this repository (owner action D9). `NEXT_PUBLIC_SENTRY_DSN` is already set on the Vercel project (Sentry project `education-sports-web`, org `personal-yu0`).
+- The Vercel project `bookchaowalit-sports-frontend` is Git-linked to this repository (production branch `main`), so a push to `main` starts a production deploy (production updates once the build succeeds) (verified 2026-11-28 via the Vercel API). Production was at commit ff8e2e3 (deployed via Vercel Git; main HEAD bc61860 was ahead only by `docs/` commits) on that date.
+  `NEXT_PUBLIC_SENTRY_DSN` is already set on the Vercel project (Sentry project `education-sports-web`, org `personal-yu0`).
 
 ## Boundaries
 
